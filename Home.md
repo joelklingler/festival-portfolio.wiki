@@ -1,1 +1,1 @@
-# E-Portfolio von [Luca](github.com/lucahuber) & [Joèl](github.com/joelklingler)
+# E-Portfolio von [Luca](http://github.com/lucahuber) & [Joèl](http://github.com/joelklingler)
