@@ -1,5 +1,3 @@
-# Design-Konzept
-
 Dieses Dokument wurde für die erste Abgabe am 06.05.2017 des Portfolio-Projektes erstellt.
 
 ## Planung
