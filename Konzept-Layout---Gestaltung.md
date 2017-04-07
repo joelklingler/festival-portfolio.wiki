@@ -36,7 +36,7 @@ Da das gewählt Thema unseres Portfolios "Musikfestivals" ist, wollen wir mit de
 
 Die Inhalte unserer Seite verschmelzen zu einem grossen Teil miteinander. Da wir die Immersion nicht mit unnötigen Links brechen wollen und die Anzahl der Inhalte nicht sonderlich gross ist, entschieden wir uns für eine Single-Page-Site. Dies bedeutet der Anwender befindet sich während seinem gesammten Besuch auf einer HTML-Page. Die Inhalte sind untereinander angeordnet.
 
-Auffallen ist die sogenannte Landing-Page. Die Landing-Page beinhaltet den Inhalt, welcher der Besucher in den ersten Momenten auf der Seite sieht. Um sofort ein Festival-Feeling zu generieren, setzen wir einen Video ein, welcher sofort abgespielt wird und die gesamte Breite und Höhe des Browsers einnimmt.    
+Auffallend ist die sogenannte Landing-Page. Die Landing-Page beinhaltet den Inhalt, welcher der Besucher in den ersten Momenten auf der Seite sieht. Um sofort ein Festival-Feeling zu generieren, setzen wir einen Video ein, welcher sofort abgespielt wird und die gesamte Breite und Höhe des Browsers einnimmt.    
 In der Browser-Mitte findet sich unser animiertes Logo. Mit einem Klick auf dieses wird die Stummschaltung des Videos aufgehoben und der Anwender kann es in vollen Zügen geniessen.    
 Falls das Video störend wirkt oder das Gerät probleme mit der Darstellung bekommt, kann dieses mit einem Klick auf die Pause-Schaltfläche gestoppt werden. Ein springender Pfeil nach unten weist den Anwender darauf hin, dass mehr Inhalt beim runterscrollen verfügbar wird.
 
