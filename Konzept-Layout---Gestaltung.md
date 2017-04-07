@@ -49,5 +49,18 @@ Das die Seite auf allen Bildschirmgrössen und Geräten so gut wie möglich auss
 ![](http://i.imgur.com/ViACHXM.png)
 
 ## Typografie
+### Schriftart
 Auf der gesamten Website wird lediglich eine Schriftart eingesetzt: [Open Sans](https://fonts.google.com/specimen/Open+Sans)    
-Wir entschieden uns für diese Schriftart, da sie ziemlich Moden wirkt, jedoch in einem sauberen und minimalistischen Styl präsentiert wird.
+Wir entschieden uns für diese Schriftart, da sie ziemlich Modern wirkt, trotzdem in einem sauberen und minimalistischen Styl präsentiert wird.
+### Schriftgrössen
+Standardmässig werden auf der Webseite folgende Schriftgrössen eingesetzt:    
+Navigations-Texte: 14px
+Überschriften: 32px
+Normale-Texte: 16px
+
+### Farben
+Das Logo besteht aus den Farben Gelb (#FFE680) und Schwarz-Grau (#333333). Diese Farben finden sich auf der gesammten Website folgendermassen wieder:    
+Texte: Schwarz-Grau
+Symbole und Links: Gelb
+#### Video-Filter
+Damit die grellen Farben des Videos in der Landing-Page den Besucher nicht sofort erschlagen, wird dieses mit einem Schwarz-Weis-Filter versehen. Erst beim Klick auf das Logo wird das Video im gesammten Farb-Spektrum wiedergegeben.
