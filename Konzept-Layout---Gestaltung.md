@@ -29,3 +29,11 @@ Damit wir nicht gleichzeitig an einer Teilaufgabe (Issue) arbeiten und so unsere
 ![Project](http://i.imgur.com/ejJ6KTK.png)
 
 Die erstellten Issues werden in diesem Board als Karten visualisiert. Auf diese Weise steht stets eine Übersicht der geplanten und durchgeführten Aufgaben zur Verfügung.
+
+# Layout
+## Beschreibung der Seite
+Da das gewählt Thema unseres Portfolios "Musikfestivals" ist, wollen wir mit der erstellten Website die Gefühle und Emotionen, welche ein Festivalgänger erfährt, an den Besucher weiterleiten. Aus diesem Grund setzen wir bunte Farben und viele Bilder ein, um die Seite so lebendig wie möglich zu Gestalten.
+
+Die Inhalte unserer Seite verschmelzen zu einem grossen Teil miteinander. Da wir die Immersion nicht mit unnötigen Links brechen wollen und die Anzahl der Inhalte nicht sonderlich gross ist, entschieden wir uns für eine Single-Page-Site. Dies bedeutet der Anwender befindet sich während seinem gesammten Besuch auf einer HTML-Page. Die Inhalte sind untereinander angeordnet.
+
+Auffallen ist die sogenannte Landing-Page. Die Landing-Page beinhaltet den Inhalt, welcher der Besucher in den ersten Momenten auf der Seite sieht. Um sofort ein Festival-Feeling zu generieren, setzen wir einen Video ein, welcher sofort abgespielt wird und die gesamte Breite und Höhe des Browsers einnimmt.
