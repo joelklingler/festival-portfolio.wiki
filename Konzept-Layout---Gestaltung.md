@@ -24,7 +24,7 @@ Der Erledigungsgrad der Teilaufgaben ist auf einen Blick ersichtlich:
 [invalid](https://github.com/joelklingler/portfolio/labels/invalid) - Dieser Task wird nicht mehr benötigt.
 
 ## Zusammenarbeit
-Damit wir nicht gleichzeitig an einer Teilaufgabe (Issue) arbeiten und so unsere Arbeit gegenseitig überschreiben, erstellten wir ein [GitHub-Projekt](https://github.com/joelklingler/portfolio/projects/1): (Nicht zu verwechseln mit einem GitHub Reository).
+Damit wir nicht gleichzeitig an einer Teilaufgabe (Issue) arbeiten und so unsere Arbeit gegenseitig überschreiben, erstellten wir ein [GitHub-Projekt](https://github.com/joelklingler/portfolio/projects/1): (Nicht zu verwechseln mit einem GitHub Repository).
 
 ![Project](http://i.imgur.com/ejJ6KTK.png)
 
