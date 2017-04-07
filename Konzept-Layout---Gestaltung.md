@@ -1,9 +1,9 @@
 Dieses Dokument wurde für die erste Abgabe am 07.04.2017 des Portfolio-Projektes erstellt.
 
-## Planung
+# Planung
 Mit der Arbeit an diesem Projekt öffnete sich für uns die Möglichkeit die Kollaborationsplattform GitHub besser kennenzulernen. Aus diesem Grund gestalteten wir die Planung mit Hilfe der von GitHub zur Verfügung gestellten Tools.
 
-### Meilensteine & Teilaufgaben
+## Meilensteine & Teilaufgaben
 Im GitHub internen Issue-Tracker können [Meilensteine](https://github.com/joelklingler/portfolio/milestones) erstellt werden. Wir erstellten drei Meilensteine, welche je einen Abgabetermin representieren:
 
 [Layout finished](https://github.com/joelklingler/portfolio/milestone/1) - Termin: 31.03.2017   
@@ -19,7 +19,7 @@ Für die einzelnen Teilaufgaben erstellten wir [Issues](https://github.com/joelk
 [help wanted](https://github.com/joelklingler/portfolio/labels/help%20wanted) - Hilfe wird benötigt, der Entwickler ist blockiert.  
 [invalid](https://github.com/joelklingler/portfolio/labels/invalid) - Dieser Task wird nicht mehr benötigt.
 
-### Zusammenarbeit
+## Zusammenarbeit
 Damit wir nicht gleichzeitig an einer Teilaufgabe (Issue) arbeiten und so unsere Arbeit gegenseitig überschreiben, erstellten wir ein [GitHub-Projekt](https://github.com/joelklingler/portfolio/projects/1): (Nicht zu verwechseln mit einem GitHub Reository).
 
 ![Project](http://i.imgur.com/ejJ6KTK.png)
