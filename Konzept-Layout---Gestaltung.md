@@ -13,6 +13,9 @@ Im GitHub internen Issue-Tracker können [Meilensteine](https://github.com/joelk
 
 Für die einzelnen Teilaufgaben erstellten wir [Issues](https://github.com/joelklingler/portfolio/issues), die mit Labels kategorisiert worden sind und den jeweiligen Meilensteinen zugewiesen wurden.
 
+Der Erledigungsgrad der Teilaufgaben ist auf einen Blick ersichtlich:
+![](http://i.imgur.com/vDRiiAU.png)
+
 [assignment-task](https://github.com/joelklingler/portfolio/labels/assignment-task) - Tätigkeiten welche durch die Aufgabenstellung verlangt werden und unbedingt durchgeführt werden müssen, da diese kritisch für die Bewertung sind.  
 [bug](https://github.com/joelklingler/portfolio/labels/bug) - Fehler in der bestehenden Code-Basis.  
 [feature](https://github.com/joelklingler/portfolio/labels/feature) - Geplante Funktionalität.  
