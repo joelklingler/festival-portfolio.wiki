@@ -45,3 +45,5 @@ Um das Video in seiner gesammten Pracht darzustellen, wird auf der Landing-Page 
 ## Responsive
 Das die Seite auf allen Bildschirmgrössen und Geräten so gut wie möglich aussieht, liegt uns beiden sehr am Herz. Aus diesem Grunde wird beispielsweise die Navigation bei einer gewissen Grösse durch ein aufklappbares Navigationsoverlay ersetzt, welches die gesammte Bildschirmfläche einnimmt.
 
+## Wireframe
+![](http://i.imgur.com/ViACHXM.png)
