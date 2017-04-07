@@ -47,3 +47,7 @@ Das die Seite auf allen Bildschirmgrössen und Geräten so gut wie möglich auss
 
 ## Wireframe
 ![](http://i.imgur.com/ViACHXM.png)
+
+## Typografie
+Auf der gesamten Website wird lediglich eine Schriftart eingesetzt: [Open Sans](https://fonts.google.com/specimen/Open+Sans)    
+Wir entschieden uns für diese Schriftart, da sie ziemlich Moden wirkt, jedoch in einem sauberen und minimalistischen Styl präsentiert wird.
