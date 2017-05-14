@@ -29,6 +29,13 @@ Die Unmengen Müll, welche der Mensch hinterlässt, stört uns. Wir ersetzten di
 #### Bearbeitet
 ![](http://i.imgur.com/uczrs1x.jpg)
 
+### Eidgenossen
+#### Original
+![](http://i.imgur.com/2rhiJdS.jpg)
+Die Schweiz ist trotz der geringen geografischen Grösse stets sehr gut an allen grossen Festivals vertreten. Indem wir alles ausser die Schweizer-Flaggen grau Färben lässt sich dies gut darstellen.
+#### Bearbeitet
+![](http://i.imgur.com/MZkDvEn.jpg)
+
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
 
