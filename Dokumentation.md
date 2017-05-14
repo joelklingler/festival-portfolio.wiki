@@ -59,7 +59,7 @@ Das Bild enthält Elemente, welche typisch für den Sommer sind, wie beispielswe
 
 ### Nachtleben
 #### Original
-![](http://imgur.com/ldohzar)
+![](http://i.imgur.com/ldohzar.jpg)
 Das Bild stellt einen typischen Festivalabend auf dem Festivalgelände dar. Um das Bild wärmer und ruhiger wirken zu lassen haben wir es etwas dünkler gemacht sowie die Lichtstrahlen entfernt, welche für uns zu sehr im Fokus waren. Zusätzlich haben wir einen rötlichen Filter über das Bild gelegt, welcher das Bild sofort wärmer wirken lässt.
 #### Bearbeitet
 ![](http://i.imgur.com/3eKzsuY.jpg)
@@ -70,7 +70,7 @@ Das Bild stellt einen typischen Festivalabend auf dem Festivalgelände dar. Um d
 Bei diesem Bild wollten wir dem Betrachter das Gefühl geben, dass das Bild aus früheren Zeiten stammt. Um diesen Effekt zu erzielen haben wir Vintage eingesetzt.
 Für den Geschmack von Joèl ist das Bild an gewissen Stellen ein wenig zu Dunkel - vor allem an Stellen, welche im Original bereits sehr dunkel waren, wie beispielsweise der Wald.
 #### Bearbeitet
-![](http://imgur.com/l4nIril)
+![](http://i.imgur.com/l4nIril.jpg)
 
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
