@@ -23,7 +23,23 @@ Die Aufnahmen wurden mit einer GoPro mit einer Headstrap-Mount erstellt und mit 
 
 ## Fazit
 ### Joèl Klingler
-blabla
+Ich freute mich auf dieses Projekt, da ich wiedereinmal meine Front-End-Kentnisse auffrischen konnte. Zu beginn wollte ich ein Front-End-Framework wie [Bulma](http://bulma.io/) verwenden, doch Luca überredete mich die Seite von Grund auf selbst zu Gestalten.
+Da Luca mehr Erfahrungen in der Front-End-Entwicklung hatte, übernahm er die Entwicklung der Grundstruktur. Da wir sehr früh mit der Entwicklung begannen, konnten wir die restliche Zeit mit Herumexperimentieren nutzen. Ich recherchierte über die verschiedenen Parallax-Frameworks und implementierte anschliessend folgende libraries: [Prallax.js von matthew wagerfield](http://matthew.wagerfield.com/parallax/) und [Parallax.js von pixelcog](http://pixelcog.github.io/parallax.js/).
+
+Mit der Parallax Lösung von Matthew Wagerfield realisierte ich den Effekt auf der Landing-Page. Mit dem Framework können Medien aufgrund der Mausposition oder der Orientierung des Gerätes verschoben werden. Dadurch entsteht ein ähnlicher Effekt wie beim iPhone Hintergrundbild seit iOS 7.
+
+Das zweite Parallax Framework ermöglichte den klassischen Parallax-Effekt beim Scrollen. Dieser ist in den Abschnitten "Medien" und vor dem Footer zu erkennen.
+
+Da beide Frameworks zur Initialisierung der Effekte die Methode parallax() zur Verfügung stellen, entstand ein Konflikt. Vor dem referenzieren des zweiten Parallax-Framework musste die Methode des ersten Umbenannt werden. Dadurch wurde keine Funktionalität verloren und es konnten trotzdem beide Lösungen verwendet werden.
+```
+<script src="js/lib/jquery.parallax.min.js"></script>
+<script>
+    // Rename jquery.parallax.min.js parallax() for parallax.min.js parallax()
+    $.fn.parallaxEngine = $.fn.parallax;
+</script>
+<script src="js/lib/parallax.min.js"></script>
+```
+
 ### Luca Huber
 blablabla
 
