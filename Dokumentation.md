@@ -1,10 +1,24 @@
 # Dokumentation
 ## Reflexion der Bildmanipulationen
 blablabla
+
 ## Reflexion Video
-Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige kreierung von Kurzvideos. 
+Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
+
+Das so ziemlich jedes Festival über einen "Aftermovie" auf YouTube verügt, konnten wir hochwertiges Vidematerial von dort abgreifen. Die verwendeten Videos sind im Impressum, sowie in der Quellenangabe aufgelistet.
+
+Um trotz des grösstenteils externen Quellmaterials eine eigene Arbeit präsentieren zu können, entschieden wir uns einen kleinen Video nach folgendem Schema zu drehen:
+1. Erwachen am Tag der Abreise
+2. Aufbruch zum Festival
+3. Festival
+4. Heimkehr
+
+Lediglich in Punkt 3 verwenden wir externes Video-Material. Die restlichen Videos wurden von uns selbst gedreht. Die Geschichte des Filmes soll dem Betrachter das Gefühl geben, dass er selbst am Festival teilnimmt. Deshalb ist das Video grösstenteils im POV (Point-of-view) Blickwinkel gedreht.
+
 ## Fazit
 ### Joèl Klingler
 blabla
 ### Luca Huber
 blablabla
+
+## Quellen
