@@ -36,6 +36,13 @@ Die Schweiz ist trotz der geringen geografischen Grösse stets sehr gut an allen
 #### Bearbeitet
 ![](http://i.imgur.com/MZkDvEn.jpg)
 
+### Summer-Vibe
+#### Original
+![](http://i.imgur.com/m4GaUgo.jpg)
+In den Aftermovies der Festivals scheint stets das schönste Wetter zu sein. Mit einem Filter wollten wir einen ähnlichen Effekt erzielen. Es soll so aussehen, als würde die Sonne direkt von der Seite in die Kamera scheinen. Auch hier gilt "weniger ist mehr" und wir mussten aufpassen es nicht zu übertreiben.
+#### Bearbeitet
+![](http://i.imgur.com/DM3Jv0E.jpg)
+
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
 
