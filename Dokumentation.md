@@ -3,7 +3,7 @@
 ### Mensch & Natur
 #### Original
 ![](http://i.imgur.com/lKkbbgO.jpg)
-Wo der Mensch war wächst nachher meist nichts mehr - oder so heisst es. Mit dem Bild eines Grashalmes wollten mir zeigen, dass der Mensch und die Natur koexistieren können. Deshalb wurde der Grashalm besonders hervorgehoben indem der Hintergrund unscharf gemacht worden ist. Dies war sehr aufwendig, da die Grenzen des Grashalmes einzeln definiert werden mussten.
+Wo der Mensch war, wächst nachher meist nichts mehr - oder so heisst es. Mit dem Bild eines Grashalmes wollten mir zeigen, dass der Mensch und die Natur koexistieren können. Deshalb wurde der Grashalm besonders hervorgehoben indem der Hintergrund unscharf gemacht worden ist. Dies war sehr aufwendig, da die Grenzen des Grashalmes einzeln definiert werden mussten.
 #### Bearbeitet
 ![](http://i.imgur.com/SYy26xv.jpg)
 
@@ -11,28 +11,28 @@ Wo der Mensch war wächst nachher meist nichts mehr - oder so heisst es. Mit dem
 #### Original
 ![](http://i.imgur.com/G3Hhrg5.jpg)
 Uns störte das Handy und der Kopf eines Besuchers im Bild. Wir wollen diese entfernen.
-Wir sind mit dem Resultat zu Frieden. Bei der bearbeitung mussten wir aufpassen, dass die Menschenmassen sich nicht zu sehr wiederholen. Dadurch wäre unsere Änderung sofort als solche erkennbar.
+Wir sind mit dem Resultat zu Frieden. Bei der Bearbeitung mussten wir aufpassen, dass die Menschenmassen sich nicht zu sehr wiederholen. Dadurch wäre unsere Änderung sofort als solche erkennbar.
 #### Bearbeitet
 ![](http://i.imgur.com/MUh2LLn.jpg)
 
 ### Nachtmarsch
 #### Original
 ![](http://i.imgur.com/m3bfqGy.jpg)
-Der Unheimliche Waldweg gefällt uns nicht. Wir möchten diesen Aufhellen indem wir das Licht der Lampe stärker erscheinen lassen. Schwierig war die korrekte Mischung zwischen hell und dunkel zu finden, da das Bild durch eine Überbelichtung schlechter aussehen würde.
+Der unheimliche Waldweg gefällt uns nicht. Wir möchten diesen aufhellen indem wir das Licht der Lampe stärker erscheinen lassen. Schwierig war die korrekte Mischung zwischen hell und dunkel zu finden, da das Bild durch eine Überbelichtung schlechter aussehen würde.
 #### Bearbeitet
 ![](http://i.imgur.com/wbwKMIn.jpg)
 
 ### Müllhalde
 #### Original
 ![](http://i.imgur.com/ERCe7oc.jpg)
-Die Unmengen Müll, welche der Mensch hinterlässt, stört uns. Wir ersetzten die störenden Objekte mit dem Stempel-Werkzeug mit einem passenden Hintergrund. In diesem Fall der Wiese. Wir finden dies sehr gut gelungen - es ist kein Unterschied zu erkennen.
+Die Unmengen Müll, welche der Mensch hinterlässt, stört uns. Wir ersetzten die störenden Objekte mit dem Stempel-Werkzeug durch einen passenden Hintergrund. In diesem Fall der Wiese. Wir finden dies sehr gut gelungen - es ist kein Unterschied zu erkennen.
 #### Bearbeitet
 ![](http://i.imgur.com/uczrs1x.jpg)
 
 ### Eidgenossen
 #### Original
 ![](http://i.imgur.com/2rhiJdS.jpg)
-Die Schweiz ist trotz der geringen geografischen Grösse stets sehr gut an allen grossen Festivals vertreten. Indem wir alles ausser die Schweizer-Flaggen grau Färben lässt sich dies gut darstellen.
+Die Schweiz ist trotz der geringen geografischen Grösse stets sehr gut an allen grossen Festivals vertreten. Indem wir alles ausser die Schweizer-Flaggen graufärben lässt sich dies gut darstellen.
 #### Bearbeitet
 ![](http://i.imgur.com/MZkDvEn.jpg)
 
@@ -53,7 +53,7 @@ Im originalem Bild sieht man wie die Sonne durch die Wolken drückt. Diese Effek
 ### Ballonfahrt
 #### Original
 ![](http://i.imgur.com/t85QRwM.jpg)
-adfsadsf
+Das Bild enthält Elemente, welche typisch für den Sommer sind, wie beispielsweise Seifenblasen oder der Heissluftballon. Darauf haben wir nun aufgebaut und wollten ein Bild präsentieren, welches einen warmen Sommerabend darstellt. Dazu haben wir störende Elemente im Hintergrund entfernt und einen warmen Filter darübergelegt.
 #### Bearbeitet
 ![](http://i.imgur.com/BkOeH7c.jpg)
 
