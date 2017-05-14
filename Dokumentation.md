@@ -13,8 +13,13 @@ Um trotz des grösstenteils externen Quellmaterials eine eigene Arbeit präsenti
 3. Festival
 4. Heimkehr
 
-Lediglich in Punkt 3 verwenden wir externes Video-Material. Die restlichen Videos wurden von uns selbst gedreht. Die Geschichte des Filmes soll dem Betrachter das Gefühl geben, dass er selbst am Festival teilnimmt. Deshalb ist das Video grösstenteils im POV (Point-of-view) Blickwinkel gedreht:
+Lediglich in Punkt 3 verwenden wir zum Teil externes Video-Material. Die restlichen Videos wurden von uns selbst gedreht. Die Geschichte des Filmes soll dem Betrachter das Gefühl geben, dass er selbst am Festival teilnimmt. Deshalb ist das Video grösstenteils im POV (Point-of-view) Blickwinkel gedreht:
 ![](http://i.imgur.com/1UHiW9D.png)
+
+Die Aufnahmen wurden mit einer GoPro mit einer Headstrap-Mount erstellt und mit Adobe Premiere Pro bearbeitet.
+
+### Probleme und Lösungen
+- Die Videos aus externen Quellen verfügten teilweise über unterschiedliche Auflösungen und Formate. Dies führte dazu, dass zum Teil schwarze Balken im Video auftauchten. Indem wir die betroffenen Clips manuell vergrössert haben, konnten wir dies beheben. Ein Nachteil dieser Lösung ist ein Qualitätsverlust, welchen wir mit dieser Skalierung in Kauf nehmen mussten.
 
 ## Fazit
 ### Joèl Klingler
