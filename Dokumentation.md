@@ -42,6 +42,8 @@ Da beide Frameworks zur Initialisierung der Effekte die Methode parallax() zur V
 
 In einer ersten Version verwendeten wir auf der landing page ein normales Bild. In einem weiteren Schritt wollten wir dieses durch ein Video ersetzen. Das Video wird über ein YouTube-Iframe eingebunden. Damit das Video den Parallax-Effekt beibehält, mussten wir mit verschiedenen Wrapper-Klassen arbeiten und das Video "hinter dem Parallax-Container verstecken". Dies gestaltete sich als die grösste Herausforderung, da sich die Kontrollelemente wie der Pausen-Button oder das Logo weiterhin betätigen lassen sollen.
 
+**TODO LUCA: LOGO**
+
 ## Quellen
 - Electric Love Festival 2016 - Official Aftermovie: https://www.youtube.com/watch?v=vAuwk2hmp1A
 - Tomorrowland Belgium 2016 | Official Aftermovie: https://www.youtube.com/watch?v=AtdnWYqbMwc
