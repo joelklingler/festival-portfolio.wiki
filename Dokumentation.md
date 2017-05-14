@@ -50,3 +50,6 @@ In einer ersten Version verwendeten wir auf der landing page ein normales Bild. 
 - Decibel outdoor 2016 - the festival official aftermovie: https://www.youtube.com/watch?v=awAkIrfDl8c
 - Q-dance @ Electric Love Festival 2016 | Official Q-Dance Aftermovie: https://www.youtube.com/watch?v=trBanf5xBUg
 - Defqon.1 Weekend Festival 2016 | Official Q-dance Aftermovie: https://www.youtube.com/watch?v=tarY3Z0yTZw
+- Tomorrowland Mainstage (Parallax scroll #1): http://edmsauce.wpengine.netdna-cdn.com/wp-content/uploads/2014/11/1366.jpg
+- Ultra Japan Festival Mainstage (Parallax scroll #2): https://ultrajapan.com/wp-content/uploads/2015/11/japan-og-2.jpg
+- Defqon.1 Mainstage (Parallax scroll #3): http://hardstylemag.com/wp-content/uploads/2015/07/Defqon.1-2015-Mainstage-HardstyleMag.jpg
