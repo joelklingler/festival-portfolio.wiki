@@ -43,6 +43,35 @@ In den Aftermovies der Festivals scheint stets das schönste Wetter zu sein. Mit
 #### Bearbeitet
 ![](http://i.imgur.com/DM3Jv0E.jpg)
 
+### Afternoon-Feeling
+#### Original
+![](http://i.imgur.com/lvliyRV.jpg)
+Im originalem Bild sieht man wie die Sonne durch die Wolken drückt. Diese Effekt wollten wir, ähnlich wie beim letzten Bild verstärken. Das Ziel war es, das schlechte Wetter verschwinden zu lassen, indem es so aussieht als würde die Sonne direkt in die Kamera scheinen und somit das Bild verfälschen.
+#### Bearbeitet
+![](http://i.imgur.com/nPtUhuX.jpg)
+
+### Ballonfahrt
+#### Original
+![](http://i.imgur.com/t85QRwM.jpg)
+adfsadsf
+#### Bearbeitet
+![](http://i.imgur.com/BkOeH7c.jpg)
+
+### Nachtleben
+#### Original
+![](http://imgur.com/ldohzar)
+Das Bild stellt einen typischen Festivalabend auf dem Festivalgelände dar. Um das Bild wärmer und ruhiger wirken zu lassen haben wir es etwas dünkler gemacht sowie die Lichtstrahlen entfernt, welche für uns zu sehr im Fokus waren. Zusätzlich haben wir einen rötlichen Filter über das Bild gelegt, welcher das Bild sofort wärmer wirken lässt.
+#### Bearbeitet
+![](http://i.imgur.com/3eKzsuY.jpg)
+
+### Campsite
+#### Original
+![](http://i.imgur.com/fFZG2At.jpg)
+Bei diesem Bild wollten wir dem Betrachter das Gefühl geben, dass das Bild aus früheren Zeiten stammt. Um diesen Effekt zu erzielen haben wir Vintage eingesetzt.
+Für den Geschmack von Joèl ist das Bild an gewissen Stellen ein wenig zu Dunkel - vor allem an Stellen, welche im Original bereits sehr dunkel waren, wie beispielsweise der Wald.
+#### Bearbeitet
+![](http://imgur.com/l4nIril)
+
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
 
