@@ -15,6 +15,20 @@ Wir sind mit dem Resultat zu Frieden. Bei der bearbeitung mussten wir aufpassen,
 #### Bearbeitet
 ![](http://i.imgur.com/MUh2LLn.jpg)
 
+### Nachtmarsch
+#### Original
+![](http://i.imgur.com/m3bfqGy.jpg)
+Der Unheimliche Waldweg gefällt uns nicht. Wir möchten diesen Aufhellen indem wir das Licht der Lampe stärker erscheinen lassen. Schwierig war die korrekte Mischung zwischen hell und dunkel zu finden, da das Bild durch eine Überbelichtung schlechter aussehen würde.
+#### Bearbeitet
+![](http://i.imgur.com/wbwKMIn.jpg)
+
+### Müllhalde
+#### Original
+![](http://i.imgur.com/ERCe7oc.jpg)
+Die Unmengen Müll, welche der Mensch hinterlässt, stört uns. Wir ersetzten die störenden Objekte mit dem Stempel-Werkzeug mit einem passenden Hintergrund. In diesem Fall der Wiese. Wir finden dies sehr gut gelungen - es ist kein Unterschied zu erkennen.
+#### Bearbeitet
+![](http://i.imgur.com/uczrs1x.jpg)
+
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
 
