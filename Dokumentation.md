@@ -1,6 +1,19 @@
 # Dokumentation
 ## Reflexion der Bildmanipulationen
-blablabla
+### Mensch & Natur
+#### Original
+![](http://i.imgur.com/lKkbbgO.jpg)
+Wo der Mensch war wächst nachher meist nichts mehr - oder so heisst es. Mit dem Bild eines Grashalmes wollten mir zeigen, dass der Mensch und die Natur koexistieren können. Deshalb wurde der Grashalm besonders hervorgehoben indem der Hintergrund unscharf gemacht worden ist. Dies war sehr aufwendig, da die Grenzen des Grashalmes einzeln definiert werden mussten.
+#### Bearbeitet
+![](http://i.imgur.com/SYy26xv.jpg)
+
+### Weg mit der Technik
+#### Original
+![](http://i.imgur.com/G3Hhrg5.jpg)
+Uns störte das Handy und der Kopf eines Besuchers im Bild. Wir wollen diese entfernen.
+Wir sind mit dem Resultat zu Frieden. Bei der bearbeitung mussten wir aufpassen, dass die Menschenmassen sich nicht zu sehr wiederholen. Dadurch wäre unsere Änderung sofort als solche erkennbar.
+#### Bearbeitet
+![](http://i.imgur.com/MUh2LLn.jpg)
 
 ## Reflexion Video
 Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige Kreierung von Videos. Während der uns zur Verfügung stehenden Projekt-Zeit konnten wir leider keine Musikfestivals besuchen um Bildmaterial zu sammeln. Glücklicherweise verfügten wir über eine Sammlung von Videos und Bildern aus vergangenen besuchen.
