@@ -2,7 +2,7 @@
 ## Reflexion der Bildmanipulationen
 blablabla
 ## Reflexion Video
-blablabla
+Wie wir feststellen mussten, eignet sich das Thema "Musikfestivals" nicht sonderlich gut für die kurzfristige kreierung von Kurzvideos. 
 ## Fazit
 ### Joèl Klingler
 blabla
