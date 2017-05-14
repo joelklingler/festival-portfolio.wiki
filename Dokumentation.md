@@ -22,10 +22,10 @@ Die Aufnahmen wurden mit einer GoPro mit einer Headstrap-Mount erstellt und mit 
 - Die Videos aus externen Quellen verfügten teilweise über unterschiedliche Auflösungen und Formate. Dies führte dazu, dass zum Teil schwarze Balken im Video auftauchten. Indem wir die betroffenen Clips manuell vergrössert haben, konnten wir dies beheben. Ein Nachteil dieser Lösung ist ein Qualitätsverlust, welchen wir mit dieser Skalierung in Kauf nehmen mussten.![](http://i.imgur.com/2exPQWG.png)
 
 ## Fazit
-### Joèl Klingler
 Ich freute mich auf dieses Projekt, da ich wiedereinmal meine Front-End-Kentnisse auffrischen konnte. Zu beginn wollte ich ein Front-End-Framework wie [Bulma](http://bulma.io/) verwenden, doch Luca überredete mich die Seite von Grund auf selbst zu Gestalten.
 Da Luca mehr Erfahrungen in der Front-End-Entwicklung hatte, übernahm er die Entwicklung der Grundstruktur. Da wir sehr früh mit der Entwicklung begannen, konnten wir die restliche Zeit mit Herumexperimentieren nutzen. Ich recherchierte über die verschiedenen Parallax-Frameworks und implementierte anschliessend folgende libraries: [Prallax.js von matthew wagerfield](http://matthew.wagerfield.com/parallax/) und [Parallax.js von pixelcog](http://pixelcog.github.io/parallax.js/).
 
+### Parallax
 Mit der Parallax Lösung von Matthew Wagerfield realisierte ich den Effekt auf der Landing-Page. Mit dem Framework können Medien aufgrund der Mausposition oder der Orientierung des Gerätes verschoben werden. Dadurch entsteht ein ähnlicher Effekt wie beim iPhone Hintergrundbild seit iOS 7.
 
 Das zweite Parallax Framework ermöglichte den klassischen Parallax-Effekt beim Scrollen. Dieser ist in den Abschnitten "Medien" und vor dem Footer zu erkennen.
@@ -42,7 +42,7 @@ Da beide Frameworks zur Initialisierung der Effekte die Methode parallax() zur V
 
 In einer ersten Version verwendeten wir auf der landing page ein normales Bild. In einem weiteren Schritt wollten wir dieses durch ein Video ersetzen. Das Video wird über ein YouTube-Iframe eingebunden. Damit das Video den Parallax-Effekt beibehält, mussten wir mit verschiedenen Wrapper-Klassen arbeiten und das Video "hinter dem Parallax-Container verstecken". Dies gestaltete sich als die grösste Herausforderung, da sich die Kontrollelemente wie der Pausen-Button oder das Logo weiterhin betätigen lassen sollen.
 
-**TODO LUCA: LOGO**
+### Logo
 
 ## Quellen
 - Electric Love Festival 2016 - Official Aftermovie: https://www.youtube.com/watch?v=vAuwk2hmp1A
