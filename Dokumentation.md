@@ -15,6 +15,8 @@ Um trotz des grösstenteils externen Quellmaterials eine eigene Arbeit präsenti
 
 Lediglich in Punkt 3 verwenden wir externes Video-Material. Die restlichen Videos wurden von uns selbst gedreht. Die Geschichte des Filmes soll dem Betrachter das Gefühl geben, dass er selbst am Festival teilnimmt. Deshalb ist das Video grösstenteils im POV (Point-of-view) Blickwinkel gedreht.
 
+![](http://i.imgur.com/1UHiW9D.png)
+
 ## Fazit
 ### Joèl Klingler
 blabla
