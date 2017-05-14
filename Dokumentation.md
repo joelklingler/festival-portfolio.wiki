@@ -19,7 +19,7 @@ Lediglich in Punkt 3 verwenden wir zum Teil externes Video-Material. Die restlic
 Die Aufnahmen wurden mit einer GoPro mit einer Headstrap-Mount erstellt und mit Adobe Premiere Pro bearbeitet.
 
 ### Probleme und Lösungen
-- Die Videos aus externen Quellen verfügten teilweise über unterschiedliche Auflösungen und Formate. Dies führte dazu, dass zum Teil schwarze Balken im Video auftauchten. Indem wir die betroffenen Clips manuell vergrössert haben, konnten wir dies beheben. Ein Nachteil dieser Lösung ist ein Qualitätsverlust, welchen wir mit dieser Skalierung in Kauf nehmen mussten.
+- Die Videos aus externen Quellen verfügten teilweise über unterschiedliche Auflösungen und Formate. Dies führte dazu, dass zum Teil schwarze Balken im Video auftauchten. Indem wir die betroffenen Clips manuell vergrössert haben, konnten wir dies beheben. Ein Nachteil dieser Lösung ist ein Qualitätsverlust, welchen wir mit dieser Skalierung in Kauf nehmen mussten.![](http://i.imgur.com/2exPQWG.png)
 
 ## Fazit
 ### Joèl Klingler
